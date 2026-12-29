@@ -1,5 +1,11 @@
 # @pagopa/io-spid-commons
 
+## 15.0.1
+
+### Patch Changes
+
+- [#182](https://github.com/pagopa/io-spid-commons/pull/182) [`414d85c`](https://github.com/pagopa/io-spid-commons/commit/414d85cc5a0ef182ed03a9d0f1c96ddee308a725) Thanks [@rodoviti](https://github.com/rodoviti)! - Align xmldom dependency resolution to @xmldom/xmldom 0.8.15.
+
 ## 15.0.0
 
 ### Major Changes
